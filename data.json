@@ -1,0 +1,158 @@
+[
+  {
+    "nome": "Dragon Ball",
+    "data_criacao": 1986,
+    "descricao": "A primeira fase da saga de Goku, que acompanha sua infância e adolescência, a busca pelas Esferas do Dragão e os primeiros grandes torneios de artes marciais.",
+    "link": "https://pt.wikipedia.org/wiki/Dragon_Ball"
+  },
+  {
+    "nome": "Dragon Ball Z",
+    "data_criacao": 1989,
+    "descricao": "A fase mais popular da franquia, focada em Goku adulto, a chegada dos Saiyajins, e as épicas batalhas contra vilões como Freeza, Cell e Majin Buu, introduzindo o conceito de Super Saiyajin.",
+    "link": "https://pt.wikipedia.org/wiki/Dragon_Ball_Z"
+  },
+  {
+    "nome": "Dragon Ball GT",
+    "data_criacao": 1996,
+    "descricao": "Continuação da fase Z, com Goku transformado em criança. A trama envolve a busca pelas Esferas do Dragão de Estrela Negra e novas transformações, como o Super Saiyajin 4.",
+    "link": "https://pt.wikipedia.org/wiki/Dragon_Ball_GT"
+  },
+  {
+    "nome": "Dragon Ball Kai",
+    "data_criacao": 2009,
+    "descricao": "Uma versão reeditada e remasterizada de Dragon Ball Z, criada para celebrar o 20º aniversário da série. Apresenta menos material de preenchimento (fillers) e diálogos regravados.",
+    "link": "https://pt.wikipedia.org/wiki/Dragon_Ball_Kai"
+  },
+  {
+    "nome": "Dragon Ball Super",
+    "data_criacao": 2015,
+    "descricao": "A fase canônica mais recente da franquia, que se passa após a derrota de Majin Buu. Acompanha Goku e seus amigos em novos desafios contra deuses da destruição, anjos e o Torneio do Poder, introduzindo o Super Saiyajin Deus e o Super Saiyajin Azul.",
+    "link": "https://pt.wikipedia.org/wiki/Dragon_Ball_Super"
+  },
+  {
+    "nome": "Cavaleiros do Zodíaco (Saint Seiya)",
+    "data_criacao": 1986,
+    "descricao": "Um marco na animação japonesa no Brasil. Conta a história de jovens guerreiros, os Cavaleiros de Bronze, que vestem armaduras baseadas em constelações para proteger a reencarnação da deusa grega Atena.",
+    "link": "https://pt.wikipedia.org/wiki/Saint_Seiya"
+  },
+  {
+    "nome": "Sakura Card Captors",
+    "data_criacao": 1998,
+    "descricao": "A história da jovem Sakura Kinomoto, que acidentalmente libera um conjunto de cartas mágicas (Cartas Clow) e se torna uma Card Captor para recapturá-las, com a ajuda de Keroberos e Shaoran Li.",
+    "link": "https://pt.wikipedia.org/wiki/Cardcaptor_Sakura"
+  },
+  {
+    "nome": "Samurai X (Rurouni Kenshin)",
+    "data_criacao": 1996,
+    "descricao": "Ambientado no início da Era Meiji, segue Kenshin Himura, um ex-assassino lendário conhecido como 'Battousai, o Retalhador', que agora prometeu nunca mais matar e viaja como um espadachim errante.",
+    "link": "https://pt.wikipedia.org/wiki/Rurouni_Kenshin"
+  },
+  {
+    "nome": "Sailor Moon (Bishōjo Senshi Sailor Moon)",
+    "data_criacao": 1992,
+    "descricao": "Liderado por Usagi Tsukino (Serena), o anime segue um grupo de garotas que se transformam em Sailor Senshi (Guerreiras Sailor) para proteger a Terra e a galáxia de diversas forças do mal.",
+    "link": "https://pt.wikipedia.org/wiki/Sailor_Moon"
+  },
+  {
+    "nome": "El Hazard: O Mundo Alternativo",
+    "data_criacao": 1995,
+    "descricao": "Quatro estudantes e uma professora são transportados para o mundo de El Hazard, uma dimensão de fantasia, onde se envolvem em uma guerra entre tribos humanas e insetos gigantes.",
+    "link": "https://pt.wikipedia.org/wiki/El-Hazard"
+  },
+  {
+    "nome": "Bucky (Jibaku-kun)",
+    "data_criacao": 1999,
+    "descricao": "Acompanha Bucky, um garoto de um mundo sem 'coisas interessantes', que embarca em uma jornada épica no mundo Tōkūkyū, com o objetivo de capturar todos os Mushi.",
+    "link": "https://pt.wikipedia.org/wiki/Bucky_(mang%C3%A1)"
+  },
+  {
+    "nome": "Fly (Dragon Quest: Dai no Daibouken)",
+    "data_criacao": 1991,
+    "descricao": "Baseado na famosa série de RPG Dragon Quest. Narra a saga do jovem Fly (Dai) e seus amigos enquanto treinam magia e habilidades de luta para derrotar o Senhor do Mal Hadlar e seus subordinados.",
+    "link": "https://pt.wikipedia.org/wiki/Dragon_Quest:_Dai_no_Daib%C5%8Dken"
+  },
+  {
+    "nome": "Demon Slayer: Kimetsu no Yaiba",
+    "data_criacao": 2019,
+    "descricao": "Um fenômeno mundial recente. Tanjiro Kamado junta-se ao Corpo de Exterminadores de Demônios para vingar a morte de sua família e encontrar a cura para sua irmã Nezuko, que foi transformada em demônio.",
+    "link": "https://pt.wikipedia.org/wiki/Demon_Slayer:_Kimetsu_no_Yaiba"
+  },
+  {
+    "nome": "JoJo's Bizarre Adventure",
+    "data_criacao": 2012,
+    "descricao": "Segue as aventuras da família Joestar através de gerações, cada uma com um 'JoJo' como protagonista, lutando contra inimigos sobrenaturais usando poderes como Hamon ou, mais tarde, os 'Stands'.",
+    "link": "https://pt.wikipedia.org/wiki/JoJo%27s_Bizarre_Adventure"
+  },
+  {
+    "nome": "Pokémon",
+    "data_criacao": 1997,
+    "descricao": "Um sucesso estrondoso de mídia. Acompanha Ash Ketchum em sua jornada para se tornar um Mestre Pokémon, capturando e treinando criaturas fantásticas para batalhas.",
+    "link": "https://pt.wikipedia.org/wiki/Pok%C3%A9mon_(anime)"
+  },
+  {
+    "nome": "Naruto",
+    "data_criacao": 2002,
+    "descricao": "A primeira fase da saga de Naruto Uzumaki, um jovem ninja da Vila da Folha que sonha em se tornar Hokage (o líder da vila) para ser reconhecido por todos.",
+    "link": "https://pt.wikipedia.org/wiki/Naruto"
+  },
+  {
+    "nome": "Naruto Shippuden",
+    "data_criacao": 2007,
+    "descricao": "A segunda parte da saga Naruto, que se passa dois anos e meio após a primeira. Naruto retorna de seu treinamento e se junta aos amigos para enfrentar a organização criminosa Akatsuki e buscar a redenção de Sasuke.",
+    "link": "https://pt.wikipedia.org/wiki/Naruto_Shippuden"
+  },
+  {
+    "nome": "One Piece",
+    "data_criacao": 1999,
+    "descricao": "Acompanha Monkey D. Luffy e sua tripulação, os Piratas do Chapéu de Palha, em busca do maior tesouro do mundo, o One Piece, para que Luffy possa se tornar o Rei dos Piratas.",
+    "link": "https://pt.wikipedia.org/wiki/One_Piece"
+  },
+  {
+    "nome": "Attack on Titan (Shingeki no Kyojin)",
+    "data_criacao": 2013,
+    "descricao": "A humanidade vive confinada em cidades cercadas por muros gigantescos para se proteger dos Titãs, criaturas humanoides gigantes que devoram pessoas. Eren Yeager jura exterminá-los após uma tragédia pessoal.",
+    "link": "https://pt.wikipedia.org/wiki/Attack_on_Titan"
+  },
+  {
+    "nome": "Death Note",
+    "data_criacao": 2006,
+    "descricao": "O estudante prodígio Light Yagami encontra um caderno sobrenatural chamado Death Note, que permite matar qualquer pessoa cujo nome seja escrito nele. Ele decide usá-lo para 'limpar' o mundo do mal.",
+    "link": "https://pt.wikipedia.org/wiki/Death_Note"
+  },
+  {
+    "nome": "Inuyasha",
+    "data_criacao": 2000,
+    "descricao": "Kagome Higurashi é transportada para o Japão Feudal, onde conhece Inuyasha, um meio-demônio. Juntos, eles viajam para recuperar os fragmentos da Joia de Quatro Almas, enfrentando demônios e descobrindo a história do seu passado.",
+    "link": "https://pt.wikipedia.org/wiki/InuYasha"
+  },
+  {
+    "nome": "Yu Yu Hakusho",
+    "data_criacao": 1992,
+    "descricao": "Após morrer atropelado salvando uma criança, o delinquente Yusuke Urameshi torna-se um Detetive Espiritual e é encarregado de investigar casos de yokai (demônios) no mundo humano.",
+    "link": "https://pt.wikipedia.org/wiki/Yu_Yu_Hakusho"
+  },
+  {
+    "nome": "Tenchi Muyō! Ryōōki",
+    "data_criacao": 1992,
+    "descricao": "A primeira e mais complexa série OVA. O jovem Tenchi Masaki acidentalmente liberta a pirata espacial Ryoko e é forçado a viver com uma série de garotas alienígenas que chegam à Terra, revelando a linhagem real de Tenchi.",
+    "link": "https://pt.wikipedia.org/wiki/Tenchi_Muyo!"
+  },
+  {
+    "nome": "Fullmetal Alchemist",
+    "data_criacao": 2003,
+    "descricao": "Primeira adaptação para anime. Os irmãos Elric buscam a Pedra Filosofal após uma transmutação humana falha. O enredo se desvia do mangá na metade da série.",
+    "link": "https://pt.wikipedia.org/wiki/Fullmetal_Alchemist"
+  },
+  {
+    "nome": "Fullmetal Alchemist: Brotherhood",
+    "data_criacao": 2009,
+    "descricao": "A segunda adaptação, que segue fielmente o enredo completo do mangá. Narra a busca dos irmãos Elric pela Pedra Filosofal e sua luta contra o Homúnculo e o Pai original.",
+    "link": "https://pt.wikipedia.org/wiki/Fullmetal_Alchemist:_Brotherhood"
+  },
+  {
+    "nome": "Shurato (Tenkū Senki Shurato)",
+    "data_criacao": 1989,
+    "descricao": "Shurato e Gai, dois melhores amigos, são transportados para o mundo celestial de Tenkū-Kai, onde são revelados como 'Rei Shura' e 'Rei Yasha', lutando com armaduras místicas para salvar o mundo.",
+    "link": "https://pt.wikipedia.org/wiki/Tenk%C5%AB_Senki_Shurato"
+  }
+]
